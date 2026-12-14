@@ -4,7 +4,7 @@ pull request: a4-carleytrudel-Carley-Trudel
 
 ### Visualization
 
-**![Live Visualization]()**
+Live Visualization: https://carleytrudel.github.io/a4-linkedviews/
 
 ![screenshot of visualization](image.png)
 
@@ -22,7 +22,7 @@ For this assignment, I linked a 2D scatterplot (tempo vs valence) with a 1D bar 
 
 
 ### Sources
-* ![Dataset](https://www.kaggle.com/datasets/melissamonfared/spotify-tracks-attributes-and-popularity)
+* [Dataset](https://www.kaggle.com/datasets/melissamonfared/spotify-tracks-attributes-and-popularity)
 * https://observablehq.com/@weiglemc/cs725-d3-dashboard-with-brushing-and-linking
 * https://observablehq.com/@philippkoytek/d3-part-3-brushing-and-linking
 * https://github.com/d3/d3-brush
